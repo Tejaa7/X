@@ -1,3 +1,4 @@
+https://chatgpt.com/share/69f828ca-da8c-8322-b10b-1f76baf93bf4
 # 🤖 AgentX — AI Conversation Buddy Starter Kit
 
 > **Build your own AI agent in minutes.** AgentX is a production-ready, open-source starter template for creating intelligent, memory-powered AI chatbots. Customize the personality, memory, and behavior — all from a single config file.
